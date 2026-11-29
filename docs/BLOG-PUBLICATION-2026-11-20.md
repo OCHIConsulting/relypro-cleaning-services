@@ -1,5 +1,7 @@
 # Weekly article draft: 20 November 2026
 
+Historical draft record. Resumed on 29 November in the same PR (#14), with the original cover and actual publication date; see BLOG-PUBLICATION-2026-11-29.md. The draft location below describes the earlier blocked state, not the current source location.
+
 ## Status: not published
 
 The required desktop/mobile browser QA gate is unavailable in this run: no browser-control tool is connected. The article remains a draft outside the publishing source directory, in docs/drafts/2026-11-20-end-of-tenancy-cupboards-wardrobes.md. Do not merge as a published article or claim a live URL until this gate is completed.

@@ -1,15 +1,15 @@
 ---
 title: "Move-Out Cleaning: What About Cupboards and Wardrobes?"
 description: Plan cupboard and wardrobe cleaning before moving out, with a clear emptying checklist, practical task boundaries and a useful handover plan.
-date: 2026-11-20
-updated: 2026-11-20
+date: 2026-11-29
+updated: 2026-11-29
 slug: end-of-tenancy-cupboards-wardrobes
 category: End of Tenancy
 image: /assets/images/blog/end-of-tenancy-cupboards-wardrobes.webp
 imageAlt: An empty rental bedroom with open built-in wardrobe shelves, a green cleaning caddy and flattened moving boxes in the hallway
 imageCaption: AI-generated editorial illustration.
 featured: false
-draft: true
+draft: false
 readingTime: 4
 serviceLabel: Discuss your move-out cleaning requirements
 serviceUrl: /get-quote?service=End%20of%20Tenancy
