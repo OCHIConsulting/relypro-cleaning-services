@@ -5,7 +5,7 @@ date: 2026-12-11
 updated: 2026-12-11
 slug: cleaning-before-christmas-guests
 category: Home Cleaning
-image: /assets/images/blog/cleaning-before-christmas-guests.webp
+image: /assets/images/blog/cleaning-before-christmas-guests-v2.webp
 imageAlt: A clean British dining room set for four with simple evergreen decorations and green cushions in the adjoining lounge
 imageCaption: AI-generated editorial illustration.
 featured: false

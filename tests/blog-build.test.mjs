@@ -236,7 +236,11 @@ test('every published article has a unique optimized editorial image', () => {
     const imageAlt = source.match(/^imageAlt: (.+)$/m)?.[1]?.trim();
 
     assert.ok(image, `${filename} must use a generated blog image`);
-    assert.equal(image[2], `${slug}.webp`, `${filename} image must match its slug`);
+    assert.ok(
+      image[2] === `${slug}.webp` ||
+        new RegExp(`^${slug}-v[1-9][0-9]*\\.webp$`).test(image[2]),
+      `${filename} image must match its slug, optionally with a numeric cache version`
+    );
     assert.equal(images.has(image[1]), false, `${filename} image must be unique`);
     images.add(image[1]);
     assert.ok(imageAlt?.length >= 8, `${filename} must have useful image alt text`);
