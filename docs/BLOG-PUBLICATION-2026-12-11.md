@@ -22,4 +22,6 @@ Prompt: “Use case: photorealistic-natural. Asset type: original landscape 16:9
 
 ## Rollback
 
+Production follow-up: a request to the new cover before deployment cached the site's HTML fallback at the original asset URL (HTTP 200, text/html, 30-day asset cache). Article/archive/sitemap/feed served the correct new content after deployment, but the cover did not. A fresh sibling asset name, assets/images/blog/christmas-guest-cleaning-priorities.webp, is used to avoid that poisoned cache without account-level cache purging or unrelated cache-policy changes. Same inspected image, dimensions and bytes. The original file is retained to avoid destructive removal; only the fresh URL is referenced by the article. Verify the fresh production asset only after the follow-up deployment succeeds.
+
 Revert the content-only merged PR through a new PR and let Cloudflare rebuild. Removes only this article, its cover and this note. No operational, pricing or portal changes.
